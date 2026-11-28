@@ -1,0 +1,5 @@
+target/
+.mvn/
+src/main/frontend/
+.DS_Store
+tareas.json
